@@ -1,0 +1,9 @@
+slice,n,default_rate,base_onehot_recall,base_onehot_precision,base_onehot_approval,woe_smotetomek_calibrated_2023final_recall,woe_smotetomek_calibrated_2023final_precision,woe_smotetomek_calibrated_2023final_approval
+brief: credit_history paid duly,49,0.571,0.857,0.686,0.286,0.964,0.659,0.163
+brief: purpose Other,50,0.44,0.636,0.667,0.58,0.727,0.593,0.46
+brief: duration 36m,83,0.446,0.622,0.657,0.578,0.811,0.638,0.434
+brief: account <0 DM,274,0.493,0.674,0.664,0.5,0.881,0.575,0.245
+fairness: sex female,310,0.352,0.624,0.68,0.677,0.807,0.599,0.526
+fairness: sex male,690,0.277,0.429,0.607,0.804,0.665,0.504,0.635
+fairness: foreign worker yes,963,0.307,0.503,0.639,0.758,0.723,0.54,0.589
+fairness: foreign worker no,37,0.108,0.25,0.5,0.946,0.25,0.333,0.919
