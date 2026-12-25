@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,default_recall,default_precision,recall_credit_history_paid_duly,n_credit_history_paid_duly,recall_duration_36,n_duration_36,recall_account_below_0dm,n_account_below_0dm
+base_no_augmentation,0.8219,0.7082,0.6,0.6923,1.0,10,0.5714,14,0.7692,56
+A_slice_jitter,0.8092,0.6876,0.7167,0.6056,1.0,10,0.8571,14,0.9231,56
+B_conditional_synthetic,0.8117,0.6885,0.75,0.6338,1.0,10,1.0,14,0.8846,56
+A_plus_B,0.8075,0.6786,0.7667,0.5542,1.0,10,1.0,14,0.9615,56
