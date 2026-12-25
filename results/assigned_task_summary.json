@@ -1,0 +1,304 @@
+{
+  "split": {
+    "train": 600,
+    "validation": 200,
+    "test": 200
+  },
+  "selected_on_validation": "B_conditional_synthetic",
+  "validation": [
+    {
+      "model": "base_no_augmentation",
+      "train_rows": 600,
+      "val_roc_auc": 0.8015,
+      "val_pr_auc": 0.64,
+      "val_default_recall": 0.5667,
+      "val_default_precision": 0.6538,
+      "val_recall_credit_history_paid_duly": 0.8,
+      "val_n_credit_history_paid_duly": 11,
+      "val_recall_purpose_other": 0.6667,
+      "val_n_purpose_other": 11,
+      "val_recall_duration_36": 0.6667,
+      "val_n_duration_36": 17,
+      "val_recall_account_below_0dm": 0.6897,
+      "val_n_account_below_0dm": 53
+    },
+    {
+      "model": "A_slice_jitter",
+      "train_rows": 750,
+      "val_roc_auc": 0.803,
+      "val_pr_auc": 0.6247,
+      "val_default_recall": 0.7167,
+      "val_default_precision": 0.6418,
+      "val_recall_credit_history_paid_duly": 1.0,
+      "val_n_credit_history_paid_duly": 11,
+      "val_recall_purpose_other": 0.6667,
+      "val_n_purpose_other": 11,
+      "val_recall_duration_36": 0.6667,
+      "val_n_duration_36": 17,
+      "val_recall_account_below_0dm": 0.931,
+      "val_n_account_below_0dm": 53
+    },
+    {
+      "model": "B_conditional_synthetic",
+      "train_rows": 748,
+      "val_roc_auc": 0.7914,
+      "val_pr_auc": 0.6438,
+      "val_default_recall": 0.65,
+      "val_default_precision": 0.5735,
+      "val_recall_credit_history_paid_duly": 1.0,
+      "val_n_credit_history_paid_duly": 11,
+      "val_recall_purpose_other": 0.6667,
+      "val_n_purpose_other": 11,
+      "val_recall_duration_36": 0.6667,
+      "val_n_duration_36": 17,
+      "val_recall_account_below_0dm": 0.8966,
+      "val_n_account_below_0dm": 53
+    },
+    {
+      "model": "A_plus_B",
+      "train_rows": 898,
+      "val_roc_auc": 0.7927,
+      "val_pr_auc": 0.636,
+      "val_default_recall": 0.7667,
+      "val_default_precision": 0.575,
+      "val_recall_credit_history_paid_duly": 1.0,
+      "val_n_credit_history_paid_duly": 11,
+      "val_recall_purpose_other": 1.0,
+      "val_n_purpose_other": 11,
+      "val_recall_duration_36": 0.8333,
+      "val_n_duration_36": 17,
+      "val_recall_account_below_0dm": 0.9655,
+      "val_n_account_below_0dm": 53
+    }
+  ],
+  "test": [
+    {
+      "model": "base_no_augmentation",
+      "roc_auc": 0.8219,
+      "pr_auc": 0.7082,
+      "default_recall": 0.6,
+      "default_precision": 0.6923,
+      "recall_credit_history_paid_duly": 1.0,
+      "n_credit_history_paid_duly": 10,
+      "recall_duration_36": 0.5714,
+      "n_duration_36": 14,
+      "recall_account_below_0dm": 0.7692,
+      "n_account_below_0dm": 56
+    },
+    {
+      "model": "A_slice_jitter",
+      "roc_auc": 0.8092,
+      "pr_auc": 0.6876,
+      "default_recall": 0.7167,
+      "default_precision": 0.6056,
+      "recall_credit_history_paid_duly": 1.0,
+      "n_credit_history_paid_duly": 10,
+      "recall_duration_36": 0.8571,
+      "n_duration_36": 14,
+      "recall_account_below_0dm": 0.9231,
+      "n_account_below_0dm": 56
+    },
+    {
+      "model": "B_conditional_synthetic",
+      "roc_auc": 0.8117,
+      "pr_auc": 0.6885,
+      "default_recall": 0.75,
+      "default_precision": 0.6338,
+      "recall_credit_history_paid_duly": 1.0,
+      "n_credit_history_paid_duly": 10,
+      "recall_duration_36": 1.0,
+      "n_duration_36": 14,
+      "recall_account_below_0dm": 0.8846,
+      "n_account_below_0dm": 56
+    },
+    {
+      "model": "A_plus_B",
+      "roc_auc": 0.8075,
+      "pr_auc": 0.6786,
+      "default_recall": 0.7667,
+      "default_precision": 0.5542,
+      "recall_credit_history_paid_duly": 1.0,
+      "n_credit_history_paid_duly": 10,
+      "recall_duration_36": 1.0,
+      "n_duration_36": 14,
+      "recall_account_below_0dm": 0.9615,
+      "n_account_below_0dm": 56
+    }
+  ],
+  "synthetic_quality": {
+    "jitter": {
+      "synthetic_rows": 150,
+      "exact_duplicates_of_real": 0,
+      "duration_range": [
+        6,
+        60
+      ],
+      "amount_range": [
+        344,
+        16193
+      ]
+    },
+    "conditional": {
+      "synthetic_rows": 148,
+      "exact_duplicates_of_real": 0,
+      "duration_range": [
+        6,
+        60
+      ],
+      "amount_range": [
+        489,
+        14861
+      ]
+    }
+  },
+  "explainability_base_model": {
+    "top_risk_drivers": [
+      {
+        "feature": "purpose_(vacation - does not exist?)",
+        "coefficient": 1.02,
+        "odds_ratio": 2.774
+      },
+      {
+        "feature": "purpose_car (new)",
+        "coefficient": 0.669,
+        "odds_ratio": 1.951
+      },
+      {
+        "feature": "account_check_status_< 0 DM",
+        "coefficient": 0.652,
+        "odds_ratio": 1.919
+      },
+      {
+        "feature": "foreign_worker_yes",
+        "coefficient": 0.634,
+        "odds_ratio": 1.884
+      },
+      {
+        "feature": "savings_... < 100 DM",
+        "coefficient": 0.546,
+        "odds_ratio": 1.726
+      }
+    ],
+    "top_protective": [
+      {
+        "feature": "account_check_status_no checking account",
+        "coefficient": -1.051,
+        "odds_ratio": 0.349
+      },
+      {
+        "feature": "credit_history_critical account/ other credits existing (not at this bank)",
+        "coefficient": -0.831,
+        "odds_ratio": 0.436
+      },
+      {
+        "feature": "foreign_worker_no",
+        "coefficient": -0.636,
+        "odds_ratio": 0.529
+      },
+      {
+        "feature": "savings_.. >= 1000 DM",
+        "coefficient": -0.608,
+        "odds_ratio": 0.544
+      },
+      {
+        "feature": "purpose_car (used)",
+        "coefficient": -0.593,
+        "odds_ratio": 0.553
+      }
+    ],
+    "top_permutation": [
+      {
+        "feature": "account_check_status",
+        "auc_drop_mean": 0.0964,
+        "auc_drop_std": 0.0242
+      },
+      {
+        "feature": "personal_status",
+        "auc_drop_mean": 0.0475,
+        "auc_drop_std": 0.0134
+      },
+      {
+        "feature": "purpose",
+        "auc_drop_mean": 0.0254,
+        "auc_drop_std": 0.0067
+      },
+      {
+        "feature": "credit_amount",
+        "auc_drop_mean": 0.024,
+        "auc_drop_std": 0.0114
+      },
+      {
+        "feature": "duration_in_month",
+        "auc_drop_mean": 0.0211,
+        "auc_drop_std": 0.0048
+      }
+    ]
+  },
+  "giskard_scan_base_model": {
+    "giskard_version": "2.19.1",
+    "issues_found": 15,
+    "issues": [
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `savings` == \"500 <= ... < 1000 DM\", the Balanced Accuracy is 34.33% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `savings` == \"unknown/ no savings account\", the Balanced Accuracy is 33.62% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `account_check_status` == \"no checking account\", the Balanced Accuracy is 30.46% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `purpose` == \"radio/television\", the Balanced Accuracy is 20.66% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `installment_as_income_perc` >= 3.500, the Precision is 20.47% lower than the global Precision."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `credit_amount` < 1285.500, the Balanced Accuracy is 18.76% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `property` == \"if not A121/A122 : car or other, not in attribute 6\", the Recall is 18.55% lower than the global Recall."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `present_employment_since` == \"1 <= ... < 4 years\", the Precision is 16.58% lower than the global Precision."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `credit_history` == \"critical account/ other credits existing (not at this bank)\", the Balanced Accuracy is 14.86% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `job` == \"skilled employee / official\", the Recall is 14.29% lower than the global Recall."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `duration_in_month` < 11.500, the Balanced Accuracy is 11.77% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `installment_as_income_perc` < 2.500, the Recall is 11.76% lower than the global Recall."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `account_check_status` == \"< 0 DM\", the Balanced Accuracy is 8.58% lower than the global Balanced Accuracy."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `telephone` == \"yes, registered under the customers name\", the Precision is 8.24% lower than the global Precision."
+      },
+      {
+        "group": "IssueGroup(name='Performance', description='\\nWe found some data slices in your dataset on which your model performance is lower than average. Performance bias may\\nhappen for different reasons:\\n\\n- Not enough examples in the low-performing data slice in the training set\\n- Wrong labels in the training set in the low-performing data slice\\n- Drift between your training set and test set\\n\\nTo learn more about causes and solutions, check our [guide on performance bias.](https://docs.giskard.ai/en/stable/knowledge/key_vulnerabilities/performance_bias/index.html)\\n')",
+        "description": "For records in the dataset where `sex` == \"female\", the Balanced Accuracy is 6.02% lower than the global Balanced Accuracy."
+      }
+    ],
+    "report": "results/giskard_scan_report.html"
+  }
+}
