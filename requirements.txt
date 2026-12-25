@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.5
+imbalanced-learn>=0.12
+category-encoders>=2.6
+matplotlib>=3.8
+pytest>=8.0
