@@ -1,0 +1,8 @@
+,fold,fold,roc_auc,roc_auc,pr_auc,pr_auc,brier,brier,default_precision,default_precision,default_recall,default_recall,recall_at_precision_0.60,recall_at_precision_0.60,expected_cost_per_applicant,expected_cost_per_applicant,approval_rate,approval_rate,threshold,threshold
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,,,,,,,
+base_onehot,9.5,5.9161,0.7842,0.037,0.6135,0.0592,0.1667,0.016,0.6289,0.0678,0.4917,0.0643,0.5683,0.1324,0.85,0.1024,0.765,0.0234,,
+woe,9.5,5.9161,0.787,0.0358,0.6203,0.0554,0.1647,0.0143,0.6373,0.0579,0.475,0.0399,0.56,0.1473,0.8692,0.0673,0.7758,0.0161,,
+woe_class_weight,9.5,5.9161,0.7868,0.035,0.614,0.0541,0.1863,0.0154,0.5371,0.0436,0.71,0.0629,0.5475,0.1726,0.6198,0.0965,0.6022,0.0349,,
+woe_cost_threshold,9.5,5.9161,0.787,0.0358,0.6203,0.0554,0.1647,0.0143,0.4217,0.031,0.8775,0.0654,0.56,0.1473,0.5488,0.0754,0.3717,0.075,0.146,0.0332
+woe_smotetomek_calibrated_2023final,9.5,5.9161,0.7836,0.0366,0.6167,0.0597,0.1867,0.0164,0.5366,0.0496,0.7083,0.0746,0.5425,0.1647,0.6222,0.114,0.6028,0.0398,,
