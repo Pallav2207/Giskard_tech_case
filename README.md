@@ -1,3 +1,11 @@
+# Credit Scoring with Data Augmentation
+
+Improving an imbalanced credit-scoring logistic regression model with domain-driven data augmentation. Weight-of-evidence encoding with SMOTE-Tomek sampling increased default-class recall by 32% at a 6% precision cost, with a 2% macro-F1 gain.
+
+**Stack:** Python, scikit-learn, imbalanced-learn, Jupyter
+
+---
+
 # Giskard_tech_case
 
 ## Summary
