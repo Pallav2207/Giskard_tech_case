@@ -1,0 +1,6 @@
+,roc_auc,pr_auc,brier,default_precision,default_recall,recall_at_precision_0.60,expected_cost_per_applicant,approval_rate
+base_onehot,0.7891,0.608,0.1645,0.6383,0.5,0.5333,0.835,0.765
+woe,0.7897,0.612,0.1633,0.6578,0.4933,0.55,0.837,0.775
+woe_class_weight,0.7896,0.6033,0.1845,0.532,0.72,0.5367,0.61,0.594
+woe_smotetomek_calibrated_2023final,0.7878,0.6072,0.1842,0.5388,0.7167,0.55,0.609,0.601
+woe_cost_threshold,0.7897,0.612,0.1633,0.6578,0.4933,0.55,0.837,0.775
