@@ -1,0 +1,5 @@
+model,train_rows,val_roc_auc,val_pr_auc,val_default_recall,val_default_precision,val_recall_credit_history_paid_duly,val_n_credit_history_paid_duly,val_recall_purpose_other,val_n_purpose_other,val_recall_duration_36,val_n_duration_36,val_recall_account_below_0dm,val_n_account_below_0dm
+base_no_augmentation,600,0.8015,0.64,0.5667,0.6538,0.8,11,0.6667,11,0.6667,17,0.6897,53
+A_slice_jitter,750,0.803,0.6247,0.7167,0.6418,1.0,11,0.6667,11,0.6667,17,0.931,53
+B_conditional_synthetic,748,0.7914,0.6438,0.65,0.5735,1.0,11,0.6667,11,0.6667,17,0.8966,53
+A_plus_B,898,0.7927,0.636,0.7667,0.575,1.0,11,1.0,11,0.8333,17,0.9655,53
