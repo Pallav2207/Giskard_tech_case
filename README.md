@@ -59,3 +59,21 @@ Data is downloaded from the Giskard examples repository; the script records a ch
 - `tests/` - feature engineering and metric sanity tests
 
 **Stack:** Python, scikit-learn, imbalanced-learn, category-encoders, pandas
+
+## Assigned-task response, exactly as briefed (`src/assigned_task.py`)
+
+60/20/20 train/validation/test. Two slice-focused, domain-driven augmentation techniques applied to training data only, same logistic regression retrained, selection once on validation, test touched once:
+
+- **A, slice-targeted jittered resampling:** defaults in the four weak slices resampled, amount perturbed +-15%, duration snapped to common tenors, age +-3.
+- **B, conditional synthetic generation:** new default applicants sampled from weak-slice default distributions, rejected if domain constraints fail.
+
+Validation PR AUC: base 0.640, A 0.625, B 0.644, A+B 0.636, so B was selected. Held-out test: base recall 0.600 / precision 0.692 / PR AUC 0.708; B recall 0.750 / precision 0.634 / PR AUC 0.689. Slice recall on test, base to B: duration 36m 0.571 to 1.000, account under 0 DM 0.769 to 0.885. Honest reading: augmentation buys slice recall at a precision and ranking cost; it does not create new signal.
+
+Explainability (`results/explainability_*.csv`): strongest risk drivers are purpose Other (odds ratio 2.77), new car (1.95) and account under 0 DM (1.92); permutation importance ranks account_check_status first (AUC drop 0.096).
+
+Giskard scan of the base model (`results/giskard_scan_report.html`, giskard 2.19.1): 15 issues, worst slices savings 500-1000 DM and unknown savings (balanced accuracy about 34% below global), no checking account, and sex female. This is the automated version of the brief's AI Inspector hint: wrap model and dataset, scan, augment the slices it surfaces, re-scan.
+
+```bash
+pip install "giskard==2.19.1" importlib-metadata
+python src/assigned_task.py
+```
